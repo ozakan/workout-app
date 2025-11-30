@@ -1,0 +1,44 @@
+table {
+    border-collapse: collapse;
+    width: 80%;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"] {
+    padding: 6px;
+    margin-bottom: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    margin: 4px 0;
+    font-size: 0.9em;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+

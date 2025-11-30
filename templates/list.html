@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Workout List{% endblock %}
+
+{% block content %}
+<h2>Workout Records</h2>
+
+<a href="/add">Add</a>
+<br><br>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Date</th>
+        <th>Name</th>
+        <th>Weight</th>
+        <th>Reps</th>
+        <th>Delete</th>
+        <th>Edit</th>
+    </tr>
+
+    {% for w in workouts %}
+    <tr>
+        <td>{{ w.id }}</td>
+        <td>{{ w.date }}</td>
+        <td>{{ w.name }}</td>
+        <td>{{ w.weight }}</td>
+        <td>{{ w.reps }}</td>
+
+        <td>
+            <form action="/delete/{{ w.id }}" method="post">
+                <button type="submit">Delete</button>
+            </form>
+        </td>
+
+        <td>
+            <form action="/edit/{{ w.id }}" method="get">
+                <button type="submit">Edit</button>
+            </form>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}
